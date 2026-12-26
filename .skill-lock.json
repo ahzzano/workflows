@@ -22,6 +22,7 @@
     "hermes-agent",
     "claude-code"
   ],
+  "lastSelectedScope": "global",
   "skills": {
     "api-design": {
       "installedAt": "2026-11-03T10:31:36.176Z",
@@ -130,6 +131,17 @@
       "sourceUrl": "https://github.com/ahzzano/workflows.git",
       "updatedAt": "2026-11-03T10:38:57.116Z"
     },
+    "retro": {
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "installedAt": "2026-12-16T03:06:03.522Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "b7bdff12ff1cf78179978ea0d316cff643b0cbc7",
+      "skillPath": "skills/engineering/retro/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-16T03:06:03.522Z"
+    },
     "sanity-best-practices": {
       "commit": "c4ab758a3aaff34052a8d50efd064127a6c3cc1e",
       "installedAt": "2026-12-04T13:46:46.911Z",
@@ -209,6 +221,39 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-16T02:10:34.229Z"
+    },
+    "triage": {
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "installedAt": "2026-12-21T03:36:51.159Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "4cb951d62ecccaed601cdc5f9a1b7b3d8a799635",
+      "skillPath": "skills/engineering/triage/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-21T03:36:51.159Z"
+    },
+    "wayfinder": {
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "installedAt": "2026-12-16T03:06:03.522Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "1ff04a2f61432554ac7cac676c0b01e682474dd6",
+      "skillPath": "skills/engineering/wayfinder/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-16T03:06:03.522Z"
+    },
+    "writing-for-agents": {
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "installedAt": "2026-12-21T06:42:48.126Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "ad2925850efb8973a72d2e666f7a975f9a2d4a9b",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-21T06:42:48.126Z"
     }
   },
   "version": 3

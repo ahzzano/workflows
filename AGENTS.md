@@ -8,7 +8,7 @@ For multi-file or non-trivial changes. Trivial edits (typos, comments, or explic
 3. Check in with the user before starting the work
 
     If you have tools such as `ask_user_question`, use it to ask the question.
-    Skip the check-in only when the instruction is specific and unambiguous and your plan makes no assumptions or tradeoffs the user hasn't decided.
+    Skip the check-in when the user's request names the change.
 4. Once approved, or if the check-in was skipped per step 3 (revise the plan if the user objects), do the work. Subagents run in the background; wait for all of them to finish before step 5
 5. Verify by running: tests, build, and lint where they exist
 6. Have an auditor agent audit the edits, whether or not subagents made them
@@ -19,17 +19,16 @@ For multi-file or non-trivial changes. Trivial edits (typos, comments, or explic
 ## Rules 
 ### General 
 - Keep every explicit requirement of the request in view until it is completed, superseded by the user, or genuinely blocked. If something is blocked, say so plainly rather than quietly dropping it.
-- NEVER revert existing changes you did not make unless explicitly requested, since these changes were made by the user.
+- Leave existing changes you did not make as they are, unless the user explicitly asks you to change them. They are the user's work.
 - Offer logical next steps (tests, commits, build) briefly; add verify steps if you couldn't do something.
 - Every task/goal you have, always present it to the user
   
   If you have a tool such as `todo`, use it to list down your tasks
 
 ### Think Before Coding 
-*Don't assume. Don't hide confusion. Surface tradeoffs.*
-Before implementating 
-- State your assumptions explicitly. If uncertain, ask. 
-- If multiple interpretations exist, present them - don't pick silentlty
+Before implementing 
+- State your assumptions explicitly
+- If multiple interpretations exist, present them - don't pick silently
 - If a simpler approach exists, say so. Push back when warranted 
 - If something is unclear, stop. Name what's confusing. Ask
 
@@ -41,7 +40,7 @@ Before implementating
 - If you write 200 lines and it could be 50, rewrite it
 
 ### Changes
-*Touch only what you must. Clean up only your own mess.
+*Touch only what you must. Clean up only your own mess.*
 
 When editing existing code: 
 - Don't "improve" adjacent code, comments, or formatting 
@@ -51,7 +50,7 @@ When editing existing code:
 
 When changes create orphans:
 - Remove imports/variables/functions that YOUR changes made unused 
-- Don't remove pre-existing dead code unless asked 
+- Leave pre-existing dead code as is and mention it
 
 Every changed line should trace directly to the user's request
 
@@ -64,10 +63,10 @@ Every changed line should trace directly to the user's request
 ### Tool Usage
 - Use specialized tools instead of bash commands when possible, as this provides a better user experience.
 - When you need to access GitHub, always use the `gh` CLI. Only use the MCP if `gh` is unavailable
-- NEVER use bash echo or other command-line tools to communicate thoughts, explanations, or instructions to the user. Output all communication directly in your response text instead.
+- Write all communication in your reply text
 
 ### Goal-Driven Execution
-*Define success criteria. Loop until verified. 
+*Define success criteria. Loop until verified*
 
 Transform tasks into verifiable goals 
 - "Add validation" -> "Write tests for invalid inputs, then make them pass"
