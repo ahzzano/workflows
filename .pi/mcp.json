@@ -1,0 +1,37 @@
+{
+    "mcpServers": {
+        "filesystem": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-filesystem",
+                "."
+            ]
+        },
+        "context-mode": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "context-mode"
+            ],
+            "enabled": false
+        },
+        "notion": {
+            "url": "https://mcp.notion.com/mcp",
+            "exposure": "deferred"
+        },
+        "deepwiki": {
+            "url": "https://mcp.deepwiki.com/mcp"
+        },
+        "playwright": {
+            "command": "npx",
+            "args": [
+                "@playwright/mcp@latest"
+            ]
+        },
+        "Sanity": {
+            "type": "http",
+            "url": "https://mcp.sanity.io"
+        }
+    }
+}

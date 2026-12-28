@@ -1,0 +1,47 @@
+{
+  "lastChangelogVersion": "1.12.0",
+  "theme": "system",
+  "defaultProvider": "anthropic",
+  "defaultModel": "claude-sonnet-5-5",
+  "packages": [
+    "npm:pi-web-search",
+    "npm:pi-lens",
+    "git:github.com/DietrichGebert/ponytail",
+    "npm:@porche/pi-usage",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@juicesharp/rpiv-todo",
+    "npm:pi-claude-subscription-connector",
+    "npm:@tintinweb/pi-subagents",
+    "npm:@narumitw/pi-plan-mode",
+    "git:github.com/code-yeongyu/pi-nested-agents-md",
+    "npm:pi-compact-tools",
+    "npm:@quandev104/pi-style"
+  ],
+  "tuiMode": "fullscreen",
+  "warnings": {
+    "anthropicExtraUsage": false
+  },
+  "modelThinkingLevels": {
+    "anthropic/claude-sonnet-5-5": "medium"
+  },
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.7.0",
+    "{\"source\":\"npm:@porche/pi-usage\",\"scope\":\"user\"}": "0.3.5",
+    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.27.0",
+    "{\"source\":\"git:github.com/code-yeongyu/pi-nested-agents-md\",\"scope\":\"user\"}": "0.1.1",
+    "{\"source\":\"npm:@nguyenquangthai/pi-omp-theme\",\"scope\":\"user\"}": "1.0.26",
+    "{\"source\":\"npm:pi-claude-subscription-connector\",\"scope\":\"user\"}": "1.3.0",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.68.0",
+    "{\"source\":\"npm:@quandev104/pi-style\",\"scope\":\"user\"}": "0.5.23",
+    "{\"source\":\"npm:pi-compact-tools\",\"scope\":\"user\"}": "0.18.1",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"project\"}": "4.9.0",
+    "{\"source\":\"npm:@porche/pi-usage\",\"scope\":\"project\"}": "0.3.5",
+    "{\"source\":\"npm:pi-claude-subscription-connector\",\"scope\":\"project\"}": "1.3.0",
+    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"project\"}": "0.27.0",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"project\"}": "0.68.0",
+    "{\"source\":\"git:github.com/code-yeongyu/pi-nested-agents-md\",\"scope\":\"project\"}": "0.1.1",
+    "{\"source\":\"npm:pi-compact-tools\",\"scope\":\"project\"}": "0.18.1",
+    "{\"source\":\"npm:@quandev104/pi-style\",\"scope\":\"project\"}": "0.5.23"
+  },
+  "hideThinkingBlock": true
+}

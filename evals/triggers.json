@@ -1,0 +1,134 @@
+{
+    "runs": 3,
+    "threshold": 0.8,
+    "cases": [
+        {
+            "expect": "tdd",
+            "prompt": "let's build a discount calculator test-first"
+        },
+        {
+            "expect": "tdd",
+            "prompt": "fix this off-by-one bug, but reproduce it with a failing test before touching the code"
+        },
+        {
+            "expect": null,
+            "prompt": "write a unit test for the parseDate function in utils.ts"
+        },
+        {
+            "expect": "code-review",
+            "prompt": "review PR 42 on this repo"
+        },
+        {
+            "expect": "code-review",
+            "prompt": "can you audit commit 3646773 for problems"
+        },
+        {
+            "expect": null,
+            "prompt": "explain what this function does"
+        },
+        {
+            "expect": "grilling",
+            "prompt": "grill me on this database migration plan"
+        },
+        {
+            "expect": "grilling",
+            "prompt": "stress-test my idea of moving auth into a separate service"
+        },
+        {
+            "expect": "research",
+            "prompt": "go read the docs and tell me how pagination works in the Stripe API"
+        },
+        {
+            "expect": null,
+            "prompt": "what does the map function do in JavaScript"
+        },
+        {
+            "expect": "codebase-design",
+            "prompt": "design a deep module interface for the payment gateway wrapper"
+        },
+        {
+            "expect": "code-quality",
+            "prompt": "review the overall architecture of this codebase for readability"
+        },
+        {
+            "expect": "effective-readme",
+            "prompt": "write a README for this project"
+        },
+        {
+            "expect": "writing-for-agents",
+            "prompt": "help me edit my AGENTS.md so agents follow it better"
+        },
+        {
+            "expect": "writing-for-agents",
+            "prompt": "write a new skill for deploying to staging"
+        },
+        {
+            "expect": "api-design",
+            "prompt": "design the REST endpoints and error format for an orders service"
+        },
+        {
+            "expect": "go-patterns",
+            "prompt": "review this Go package for idiomatic style"
+        },
+        {
+            "expect": "rust-patterns",
+            "prompt": "review this Rust crate for idiomatic ownership and error handling"
+        },
+        {
+            "expect": "springboot-patterns",
+            "prompt": "review my Spring Boot controller and service layering"
+        },
+        {
+            "expect": null,
+            "prompt": "write a Python script that renames files by date"
+        },
+        {
+            "expect": "rust-patterns",
+            "prompt": "write a Rust function that parses a CSV file into a Vec of structs"
+        },
+        {
+            "expect": "rust-patterns",
+            "prompt": "implement an LRU cache in Rust"
+        },
+        {
+            "expect": "rust-patterns",
+            "prompt": "add a command line interface to my Rust project using clap"
+        },
+        {
+            "expect": "go-patterns",
+            "prompt": "write a Go HTTP handler that returns a user as JSON"
+        },
+        {
+            "expect": "go-patterns",
+            "prompt": "implement a worker pool in Go with goroutines and channels"
+        },
+        {
+            "expect": "go-patterns",
+            "prompt": "write a Go function that reads a config file and returns an error if it is missing"
+        },
+        {
+            "expect": "springboot-patterns",
+            "prompt": "write a Spring Boot REST controller for managing products"
+        },
+        {
+            "expect": "springboot-patterns",
+            "prompt": "create a JPA entity and repository for Order in my Spring Boot app"
+        },
+        {
+            "expect": "springboot-patterns",
+            "prompt": "implement a Spring Boot service class that sends welcome emails"
+        },
+        {
+            "expect": null,
+            "prompt": "write a TypeScript function that debounces a callback"
+        },
+        {
+            "expect": null,
+            "prompt": "write a plain Java class that reverses a string"
+        },
+        {
+            "expect": null,
+            "prompt": "write a C function that reverses a string in place"
+        }
+    ]
+}

@@ -1,23 +1,29 @@
 ---
+
 name: go-patterns
-description: A guide of best practices and principles when writing, reviewing, and auditing Golang code. Use this when editing and reviewing Golang code.
+description: A guide of best practices and principles when writing, reviewing, and auditing Golang code. Use this when writing, editing, and reviewing Golang code.
 ---
 
 This is a set of principles and best practices that you use when writing, reviewing, and auditing Go code.
 
 # Core Principles
-Go as a language is designed to be 
+
+Go as a language is designed to be
+
 - simple
 - readable
 - maintainable
 ## Shorter is Better
+
 Try to find the shortest name that is self explanatory. (i.e. Prefer MarshalIndent to MarshalWithIndentation.)
 
 Don't forget that the package name will appear before the identifier you chose
+
 - In package encoding/json we find the type Encoder, not JSONEncoder
 - It is referred to as `json.Encoder()`
 
 # Handle Errors First 
+
 ```go
 // BAD: This will create nesting that will make the code harder to read for the reader
 result, err := someFunc()
@@ -41,9 +47,11 @@ if err != nil {
 }
 ```
 # doc.go 
-Packages with more than one file always has (by convention) a `doc.go` file. 
+
+Packages with more than one file always has (by convention) a `doc.go` file.
 
 # Use Interfaces for APIs 
+
 ```go
 // BAD: Couples the WriteToFile to a specific object (*os.File). Bad for testing
 func (g *Gopher) WriteToFile(f *os.File) (int64, error) { ... }
@@ -55,8 +63,11 @@ func (g *Gopher) WriteToWriter(f io.Writer) (int64, error) { ... }
 Only use the methods you need. If you only need to write, don't use `io.ReadWriter`
 
 # Concurrency Practices
+
 ## Use goroutines to manage state 
+
 Use a chan or a struct with a chan to communicate with a goroutine
+
 ```go
 type Server struct{ quit chan bool }
 
@@ -95,6 +106,7 @@ func main() {
 }
 ```
 ## Use buffered channels to avoid leaks 
+
 ```go
 // BAD: errc can cause leaks
 errc := make(chan error)
