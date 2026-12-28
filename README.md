@@ -24,5 +24,3 @@ Windows symlinks require Developer Mode or an elevated PowerShell session. Each 
 | Claude Code | `~/.claude/skills` | `~/.claude/agents` | `~/.claude/CLAUDE.md` (Claude reads `CLAUDE.md`, so it links to `AGENTS.md`) |
 
 `agents/` holds both `.md` and `.toml` definitions, and every tool now sees both.
-
-Codex uses TOML agent definitions. All five roles (`auditor`, `planner`, `researcher`, `scout`, and `worker`) have equivalents in `agents/*.toml`; run `./install.sh codex` after adding them. The auditor, planner, and scout are instructed not to edit files. All roles inherit the parent session's sandbox; these instructions are not a separate permissions boundary. Models are inherited from the parent session, and delegation or browsing is used only when available. If this repository is already checked out at `~/.agents`, its skills are already at the Codex skills path. Codex discovers the symlinked skill directories; invoke the review skill explicitly with `$thermo-nuclear-code-quality-review` (its `agents/openai.yaml` disables implicit invocation, matching the Claude skill setting).
